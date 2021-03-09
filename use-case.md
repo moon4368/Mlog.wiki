@@ -8,6 +8,56 @@
 <th rowspan="9">공통</>
 <th rowspan="5">회원</th>
 <th>회원가입</th>
+<th>회원가입을 할 수 있어야 한다.</th>
+</tr>
+<tr>
 <th>회원로그인</th>
+<th>회원 로그인을 할 수 있어야 한다.</th>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
+</tr>
+<tr>
 </tr>
 </table>
