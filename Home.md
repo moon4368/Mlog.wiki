@@ -4,6 +4,8 @@
 http://ec2-13-125-108-168.ap-northeast-2.compute.amazonaws.com/ <=확인가능<br/>
 의식의 흐름대로 쓰는 포트폴리오 개발일지<br/>
 https://www.notion.so/ded2d634878840fb9228282e22b17ad8?v=2499368d40e845da8dfb5b2cd23283aa
+Mlog를 준비하면서 공부한 것들<br/>
+https://www.notion.so/258020d066a54dfea19e02a7b1afe6da?v=52eb7d667a32420d9e7b46283ab950b7 <br/>
 
 참고 사이트 [blex.me](https://blex.me). [velog.io](https://velog.io)
 ---
