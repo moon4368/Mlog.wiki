@@ -2,10 +2,6 @@
 
 프론트 작업은 React, 백엔드 작업은 springboot를 이용해서 블로그 모양의 게시판을 만들어야겠다. <br/>
 http://ec2-13-125-108-168.ap-northeast-2.compute.amazonaws.com/ <=확인가능<br/>
-의식의 흐름대로 쓰는 포트폴리오 개발일지<br/>
-https://www.notion.so/ded2d634878840fb9228282e22b17ad8?v=2499368d40e845da8dfb5b2cd23283aa<br/>
-Mlog를 준비하면서 공부한 것들<br/>
-https://www.notion.so/258020d066a54dfea19e02a7b1afe6da?v=52eb7d667a32420d9e7b46283ab950b7 <br/>
 
 참고 사이트 [blex.me](https://blex.me). [velog.io](https://velog.io)
 ---
